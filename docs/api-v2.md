@@ -9,7 +9,7 @@ Everything in the [v1 reference](api.md) stays valid.
 v2 only **adds** endpoints and response fields.
 
 Contents: [compatibility](#1-compatibility) · [recording upload](#2-upload-a-room-recording) ·
-[jobs](#3-jobs-progress-of-a-build) · [room plan](#4-room-plan) · [portal](#5-portal-automatic-doorway) ·
+[jobs](#3-jobs-progress-of-a-build) · [room plan](#4-room-plan) · [portal](#5-the-door-portal) ·
 [/localize additions](#6-localize-additions) · [client flows](#7-client-flows) · [status](#8-implementation-status) ·
 [devices and device log](#9-devices-and-device-log) · [3D model and scan quality](#14-the-room-in-3d-and-the-verdict-on-the-scan)
 
