@@ -25,7 +25,7 @@ class LocalizeOptions:
     min_images: int = 3  # ...and at least, before early stopping is considered
     enough_matches: int = 600  # stop matching once this many 2D-3D matches exist
     ransac_max_error_px: float = 8.0  # at the working resolution
-    # Verdict thresholds (see README "Quality verdict"):
+    # Verdict thresholds (see docs/api.md, "Quality verdict"):
     good_min_inliers: int = 60
     good_min_inlier_ratio: float = 0.25
     weak_min_inliers: int = 25

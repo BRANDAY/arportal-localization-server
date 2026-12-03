@@ -43,7 +43,7 @@ def test_anchor_crud_in_map_coordinates(api):
 
 
 def test_localize_worked_example_from_readme(api):
-    """The numbers of README section "Worked example"."""
+    """The numbers of the "Worked example" in docs/api.md."""
     api.put("/maps/metric_room/anchors/portal", json={"position": [2.0, 0.0, -3.0], "quaternion_xyzw": [0, 0, 0, 1]})
     # the server localises the camera at (2, 1.5, 0) in the map, upright, looking along map -z
     T_cvcam_from_map = cam_pose_in_map([2.0, 1.5, 0.0])

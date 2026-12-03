@@ -1348,7 +1348,7 @@ def main(argv: list[str] | None = None) -> int:
         instancelock.release_all(locks)
         say(f"COULD NOT START: {type(e).__name__}: {e}",
             "  Out of memory? Close other programs that use the graphics card (games) and start again.",
-            "  Missing module or file? Run `uv sync` once in this folder (README, Setup).", "")
+            "  Missing module or file? Run `uv sync` once in this folder (docs/guide.md, Setup).", "")
         raise
     st: State = app.state.locserver
     log.info("device %s (%s), maps %s from %s", st.pipe.device, st.pipe.device_name, sorted(st.maps), st.maps_dir)

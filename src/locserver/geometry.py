@@ -152,7 +152,7 @@ def pose_error(T_est: np.ndarray, T_ref: np.ndarray) -> tuple[float, float]:
 # ViroReact `rotation={[x, y, z]}` is in degrees and is applied as
 #     R = Rz(z) @ Ry(y) @ Rx(x)
 # i.e. rotate about the fixed X axis first, then fixed Y, then fixed Z
-# (VROQuaternion::VROQuaternion(x, y, z) in virocore; see README "Conventions").
+# (VROQuaternion::VROQuaternion(x, y, z) in virocore; see docs/api.md, "Coordinate conventions").
 def viro_euler_to_rotmat(euler_deg: Iterable[float]) -> np.ndarray:
     x, y, z = np.radians(np.asarray(list(euler_deg), dtype=float))
     return rot_z(z) @ rot_y(y) @ rot_x(x)

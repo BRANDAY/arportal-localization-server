@@ -2,7 +2,7 @@
 
 A map directory contains::
 
-    map.json        metadata (see README "Map directory")
+    map.json        metadata (see docs/pipeline.md, "Pipeline at a glance")
     anchors.json    named poses in map coordinates (mutable through the API)
     features.npz    per-image keypoints, descriptors, 3D points, poses, VLAD index
     sfm/            the COLMAP model (cameras.bin, images.bin, points3D.bin, ...)

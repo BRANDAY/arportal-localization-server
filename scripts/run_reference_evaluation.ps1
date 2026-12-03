@@ -1,4 +1,4 @@
-# Reproduces the tables of README "Measured numbers" on the public test sequence.
+# Reproduces the tables of docs/evaluation.md, "Measured numbers", on the public test sequence.
 # Usage (from the project folder, after .\scripts\get_test_data.ps1 and after building
 # the maps `tum_room` and `tum_room_sfm_only`):
 #     .\scripts\run_reference_evaluation.ps1

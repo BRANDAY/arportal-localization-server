@@ -9,8 +9,8 @@ This page is for that first run.
 Double click **`Start AR Portal Server.cmd`** in the server's folder. A window
 says "STARTING ...", then "SERVER IS RUNNING" with the address for the phone;
 the panel opens by itself. Closing the window stops the server. (By hand, and
-why three plain commands fail in an ordinary PowerShell window: README, "Run
-the server".)
+why three plain commands fail in an ordinary PowerShell window: user guide,
+["Run the server"](guide.md#run-the-server).)
 
 * Started this way the server keeps every clip, every recording (also a
   refused one), every answer and one line per request - so that a failure can
@@ -23,7 +23,7 @@ the server".)
   `nvidia-smi` must show only this server.
 * **Scan first, then localise.** While a map is being built, `/localize`
   answers slowly (the build uses the same card).
-* A scan of 60 - 90 s: see "Build time" in the README for how long the build
+* A scan of 60 - 90 s: see ["Build time"](evaluation.md#build-time) for how long the build
   takes on the reference PC.
 
 ## Where to look
@@ -107,14 +107,14 @@ first.
 8. **The build takes too long or runs out of memory.**
    Sign: the job stays in `matching` or `sfm` for minutes; "CUDA out of
    memory" in `worker.log`; the panel shows a stall.
-   Then: close everything else that uses the graphics card; see "Build time"
-   in the README for what to expect.
+   Then: close everything else that uses the graphics card; see
+   ["Build time"](evaluation.md#build-time) for what to expect.
 
 9. **The phone cannot reach the server.**
    Sign: nothing appears in the panel at all.
    Then: same Wi-Fi, the firewall question of Windows answered with "allow"
    for private networks, the address shown at the top of the panel typed into
-   the app (README, "Connect a phone").
+   the app (user guide, ["Connect a phone"](guide.md#connect-a-phone)).
 
 ## After a failure
 

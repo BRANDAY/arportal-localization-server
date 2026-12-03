@@ -1,0 +1,124 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 900" width="1280" height="900" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif">
+<defs>
+  <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto-start-reverse">
+    <path d="M0 0L10 5L0 10Z" fill="#5f6b7a"/></marker>
+  <marker id="arrT" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+    <path d="M0 0L10 5L0 10Z" fill="#5eead4"/></marker>
+  <marker id="arrA" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+    <path d="M0 0L10 5L0 10Z" fill="#fbbf24"/></marker>
+  <filter id="sh" x="-10%" y="-10%" width="120%" height="130%">
+    <feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#0b1220" flood-opacity="0.18"/></filter>
+</defs>
+<rect x="0.5" y="0.5" width="1279" height="899" rx="18" fill="#ffffff" stroke="#d6dde6"/>
+<text x="36" y="48" font-size="22" fill="#0f172a" font-weight="700" text-anchor="start" opacity="1.0">Level 3 · Components</text>
+<text x="36" y="74" font-size="15" fill="#475569" font-weight="400" text-anchor="start" opacity="1.0">Inside the HTTP API and the build worker: the modules of src/locserver and how a request moves through them.</text>
+<rect x="30" y="100" width="990" height="420" rx="14" fill="#f5f8fc" stroke="#7a8796" stroke-width="1.5" stroke-dasharray="9 6"/>
+<text x="48" y="486" font-size="16" fill="#334155" font-weight="700" text-anchor="start" opacity="1.0">HTTP API</text>
+<text x="48" y="505" font-size="13" fill="#475569" font-weight="400" text-anchor="start" opacity="1.0">[Container: FastAPI]</text>
+<rect x="60" y="168" width="210" height="118" rx="12" fill="#85bbf0" stroke="#85bbf0" stroke-width="1.5" filter="url(#sh)"/>
+<text x="165.0" y="202.275" font-size="17" fill="#0b2545" font-weight="700" text-anchor="middle" opacity="1.0">Routes</text>
+<text x="165.0" y="219.82500000000002" font-size="13" fill="#0b2545" font-weight="400" text-anchor="middle" opacity="0.85">[server.py]</text>
+<text x="165.0" y="244.72500000000002" font-size="14" fill="#0b2545" font-weight="400" text-anchor="middle" opacity="0.95">Endpoints, uploads, the</text>
+<text x="165.0" y="263.625" font-size="14" fill="#0b2545" font-weight="400" text-anchor="middle" opacity="0.95">panel&#x27;s data.</text>
+<rect x="300" y="168" width="210" height="118" rx="12" fill="#85bbf0" stroke="#85bbf0" stroke-width="1.5" filter="url(#sh)"/>
+<text x="405.0" y="202.275" font-size="17" fill="#0b2545" font-weight="700" text-anchor="middle" opacity="1.0">Which room?</text>
+<text x="405.0" y="219.82500000000002" font-size="13" fill="#0b2545" font-weight="400" text-anchor="middle" opacity="0.85">[wifihint.py, bridge.py]</text>
+<text x="405.0" y="244.72500000000002" font-size="14" fill="#0b2545" font-weight="400" text-anchor="middle" opacity="0.95">Order of rooms to try;</text>
+<text x="405.0" y="263.625" font-size="14" fill="#0b2545" font-weight="400" text-anchor="middle" opacity="0.95">external services.</text>
+<rect x="540" y="168" width="210" height="118" rx="12" fill="#85bbf0" stroke="#85bbf0" stroke-width="1.5" filter="url(#sh)"/>
+<text x="645.0" y="202.275" font-size="17" fill="#0b2545" font-weight="700" text-anchor="middle" opacity="1.0">Localiser</text>
+<text x="645.0" y="219.82500000000002" font-size="13" fill="#0b2545" font-weight="400" text-anchor="middle" opacity="0.85">[localize.py, features.py]</text>
+<text x="645.0" y="244.72500000000002" font-size="14" fill="#0b2545" font-weight="400" text-anchor="middle" opacity="0.95">ALIKED, VLAD retrieval,</text>
+<text x="645.0" y="263.625" font-size="14" fill="#0b2545" font-weight="400" text-anchor="middle" opacity="0.95">LightGlue, PnP.</text>
+<rect x="780" y="168" width="210" height="118" rx="12" fill="#85bbf0" stroke="#85bbf0" stroke-width="1.5" filter="url(#sh)"/>
+<text x="885.0" y="193.5" font-size="17" fill="#0b2545" font-weight="700" text-anchor="middle" opacity="1.0">Alignment</text>
+<text x="885.0" y="211.05" font-size="13" fill="#0b2545" font-weight="400" text-anchor="middle" opacity="0.85">[geometry.py,</text>
+<text x="885.0" y="228.60000000000002" font-size="13" fill="#0b2545" font-weight="400" text-anchor="middle" opacity="0.85">responses.py]</text>
+<text x="885.0" y="253.50000000000003" font-size="14" fill="#0b2545" font-weight="400" text-anchor="middle" opacity="0.95">Map to the phone&#x27;s AR</text>
+<text x="885.0" y="272.40000000000003" font-size="14" fill="#0b2545" font-weight="400" text-anchor="middle" opacity="0.95">world; the door&#x27;s pose.</text>
+<rect x="60" y="336" width="210" height="118" rx="12" fill="#85bbf0" stroke="#85bbf0" stroke-width="1.5" filter="url(#sh)"/>
+<text x="165.0" y="370.275" font-size="17" fill="#0b2545" font-weight="700" text-anchor="middle" opacity="1.0">Monitor, archive</text>
+<text x="165.0" y="387.825" font-size="13" fill="#0b2545" font-weight="400" text-anchor="middle" opacity="0.85">[monitor.py, archive.py]</text>
+<text x="165.0" y="412.72499999999997" font-size="14" fill="#0b2545" font-weight="400" text-anchor="middle" opacity="0.95">Devices, request log,</text>
+<text x="165.0" y="431.62499999999994" font-size="14" fill="#0b2545" font-weight="400" text-anchor="middle" opacity="0.95">localisations.</text>
+<rect x="300" y="336" width="210" height="118" rx="12" fill="#85bbf0" stroke="#85bbf0" stroke-width="1.5" filter="url(#sh)"/>
+<text x="405.0" y="360.825" font-size="17" fill="#0b2545" font-weight="700" text-anchor="middle" opacity="1.0">Job manager</text>
+<text x="405.0" y="378.375" font-size="13" fill="#0b2545" font-weight="400" text-anchor="middle" opacity="0.85">[jobs.py]</text>
+<text x="405.0" y="403.275" font-size="14" fill="#0b2545" font-weight="400" text-anchor="middle" opacity="0.95">Queues builds, starts</text>
+<text x="405.0" y="422.17499999999995" font-size="14" fill="#0b2545" font-weight="400" text-anchor="middle" opacity="0.95">the worker, reads its</text>
+<text x="405.0" y="441.07499999999993" font-size="14" fill="#0b2545" font-weight="400" text-anchor="middle" opacity="0.95">progress.</text>
+<rect x="540" y="336" width="210" height="118" rx="12" fill="#85bbf0" stroke="#85bbf0" stroke-width="1.5" filter="url(#sh)"/>
+<text x="645.0" y="370.275" font-size="17" fill="#0b2545" font-weight="700" text-anchor="middle" opacity="1.0">GPU gate</text>
+<text x="645.0" y="387.825" font-size="13" fill="#0b2545" font-weight="400" text-anchor="middle" opacity="0.85">[gate.py]</text>
+<text x="645.0" y="412.72499999999997" font-size="14" fill="#0b2545" font-weight="400" text-anchor="middle" opacity="0.95">One request on the card</text>
+<text x="645.0" y="431.62499999999994" font-size="14" fill="#0b2545" font-weight="400" text-anchor="middle" opacity="0.95">at a time; the line.</text>
+<rect x="780" y="336" width="210" height="118" rx="12" fill="#85bbf0" stroke="#85bbf0" stroke-width="1.5" filter="url(#sh)"/>
+<text x="885.0" y="370.275" font-size="17" fill="#0b2545" font-weight="700" text-anchor="middle" opacity="1.0">Map access</text>
+<text x="885.0" y="387.825" font-size="13" fill="#0b2545" font-weight="400" text-anchor="middle" opacity="0.85">[mapstore.py]</text>
+<text x="885.0" y="412.72499999999997" font-size="14" fill="#0b2545" font-weight="400" text-anchor="middle" opacity="0.95">Reads maps, saves the</text>
+<text x="885.0" y="431.62499999999994" font-size="14" fill="#0b2545" font-weight="400" text-anchor="middle" opacity="0.95">door.</text>
+<rect x="1040" y="168" width="200" height="118" rx="12" fill="#8a8a8a" stroke="#8a8a8a" stroke-width="1.5" filter="url(#sh)"/>
+<text x="1140.0" y="202.275" font-size="17" fill="#ffffff" font-weight="700" text-anchor="middle" opacity="1.0">AR Portal app</text>
+<text x="1140.0" y="219.82500000000002" font-size="13" fill="#ffffff" font-weight="400" text-anchor="middle" opacity="0.85">[Software System]</text>
+<text x="1140.0" y="244.72500000000002" font-size="14" fill="#ffffff" font-weight="400" text-anchor="middle" opacity="0.95">Staff and visitor</text>
+<text x="1140.0" y="263.625" font-size="14" fill="#ffffff" font-weight="400" text-anchor="middle" opacity="0.95">modes.</text>
+<path d="M1140 168L1140 128L165.0 128L165.0 168" fill="none" stroke="#5f6b7a" stroke-width="1.6" marker-end="url(#arr)"/>
+<rect x="518.9125" y="110" width="242.175" height="38" rx="4" fill="#ffffff"/>
+<text x="640" y="124" font-size="13.5" fill="#334155" font-weight="600" text-anchor="middle" opacity="1.0">a clip and the phone&#x27;s AR poses</text>
+<text x="640" y="141" font-size="12.5" fill="#64748b" font-weight="400" text-anchor="middle" opacity="1.0">[HTTP/JSON]</text>
+<path d="M990 227.0L1040 227.0" fill="none" stroke="#5f6b7a" stroke-width="1.6" marker-end="url(#arr)"/>
+<text x="1140" y="310" font-size="13.5" fill="#334155" font-weight="600" text-anchor="middle" opacity="1.0">answer: the room and</text>
+<text x="1140" y="327" font-size="13.5" fill="#334155" font-weight="600" text-anchor="middle" opacity="1.0">the door in AR coordinates</text>
+<path d="M270 227.0L300 227.0" fill="none" stroke="#5f6b7a" stroke-width="1.6" marker-end="url(#arr)"/>
+<path d="M510 227.0L540 227.0" fill="none" stroke="#5f6b7a" stroke-width="1.6" marker-end="url(#arr)"/>
+<path d="M750 227.0L780 227.0" fill="none" stroke="#5f6b7a" stroke-width="1.6" marker-end="url(#arr)"/>
+<path d="M165.0 286L165.0 336" fill="none" stroke="#5f6b7a" stroke-width="1.6" marker-end="url(#arr)"/>
+<path d="M645.0 286L645.0 336" fill="none" stroke="#5f6b7a" stroke-width="1.6" marker-end="url(#arr)"/>
+<path d="M885.0 286L885.0 336" fill="none" stroke="#5f6b7a" stroke-width="1.6" marker-end="url(#arr)"/>
+<path d="M270 268L340 268L340 336" fill="none" stroke="#5f6b7a" stroke-width="1.6" marker-end="url(#arr)"/>
+<rect x="30" y="560" width="1220" height="310" rx="14" fill="#f5f8fc" stroke="#7a8796" stroke-width="1.5" stroke-dasharray="9 6"/>
+<text x="48" y="836" font-size="16" fill="#334155" font-weight="700" text-anchor="start" opacity="1.0">Build worker</text>
+<text x="48" y="855" font-size="13" fill="#475569" font-weight="400" text-anchor="start" opacity="1.0">[Container: Python process, python -m locserver.jobworker]</text>
+<rect x="60" y="600" width="210" height="118" rx="12" fill="#85bbf0" stroke="#85bbf0" stroke-width="1.5" filter="url(#sh)"/>
+<text x="165.0" y="634.275" font-size="17" fill="#0b2545" font-weight="700" text-anchor="middle" opacity="1.0">Job runner</text>
+<text x="165.0" y="651.8249999999999" font-size="13" fill="#0b2545" font-weight="400" text-anchor="middle" opacity="0.85">[jobworker.py]</text>
+<text x="165.0" y="676.7249999999999" font-size="14" fill="#0b2545" font-weight="400" text-anchor="middle" opacity="0.95">Reads the job file,</text>
+<text x="165.0" y="695.6249999999999" font-size="14" fill="#0b2545" font-weight="400" text-anchor="middle" opacity="0.95">reports progress.</text>
+<rect x="300" y="600" width="210" height="118" rx="12" fill="#85bbf0" stroke="#85bbf0" stroke-width="1.5" filter="url(#sh)"/>
+<text x="405.0" y="634.275" font-size="17" fill="#0b2545" font-weight="700" text-anchor="middle" opacity="1.0">Capture readers</text>
+<text x="405.0" y="651.8249999999999" font-size="13" fill="#0b2545" font-weight="400" text-anchor="middle" opacity="0.85">[capture.py, recording.py]</text>
+<text x="405.0" y="676.7249999999999" font-size="14" fill="#0b2545" font-weight="400" text-anchor="middle" opacity="0.95">Video, images or an AR</text>
+<text x="405.0" y="695.6249999999999" font-size="14" fill="#0b2545" font-weight="400" text-anchor="middle" opacity="0.95">recording.</text>
+<rect x="540" y="600" width="210" height="118" rx="12" fill="#85bbf0" stroke="#85bbf0" stroke-width="1.5" filter="url(#sh)"/>
+<text x="645.0" y="624.825" font-size="17" fill="#0b2545" font-weight="700" text-anchor="middle" opacity="1.0">Map builder</text>
+<text x="645.0" y="642.375" font-size="13" fill="#0b2545" font-weight="400" text-anchor="middle" opacity="0.85">[mapping.py]</text>
+<text x="645.0" y="667.275" font-size="14" fill="#0b2545" font-weight="400" text-anchor="middle" opacity="0.95">Frames, ALIKED,</text>
+<text x="645.0" y="686.175" font-size="14" fill="#0b2545" font-weight="400" text-anchor="middle" opacity="0.95">LightGlue, COLMAP:</text>
+<text x="645.0" y="705.0749999999999" font-size="14" fill="#0b2545" font-weight="400" text-anchor="middle" opacity="0.95">metric map.</text>
+<rect x="780" y="600" width="210" height="118" rx="12" fill="#85bbf0" stroke="#85bbf0" stroke-width="1.5" filter="url(#sh)"/>
+<text x="885.0" y="625.5" font-size="17" fill="#0b2545" font-weight="700" text-anchor="middle" opacity="1.0">Room plan</text>
+<text x="885.0" y="643.05" font-size="13" fill="#0b2545" font-weight="400" text-anchor="middle" opacity="0.85">[roomstage.py,</text>
+<text x="885.0" y="660.5999999999999" font-size="13" fill="#0b2545" font-weight="400" text-anchor="middle" opacity="0.85">roomplan.py, roomnets.py]</text>
+<text x="885.0" y="685.4999999999999" font-size="14" fill="#0b2545" font-weight="400" text-anchor="middle" opacity="0.95">Depth, walls, corners,</text>
+<text x="885.0" y="704.3999999999999" font-size="14" fill="#0b2545" font-weight="400" text-anchor="middle" opacity="0.95">doorways.</text>
+<rect x="1020" y="600" width="210" height="118" rx="12" fill="#85bbf0" stroke="#85bbf0" stroke-width="1.5" filter="url(#sh)"/>
+<text x="1125.0" y="625.5" font-size="17" fill="#0b2545" font-weight="700" text-anchor="middle" opacity="1.0">3D model, verdict</text>
+<text x="1125.0" y="643.05" font-size="13" fill="#0b2545" font-weight="400" text-anchor="middle" opacity="0.85">[roommodel.py,</text>
+<text x="1125.0" y="660.5999999999999" font-size="13" fill="#0b2545" font-weight="400" text-anchor="middle" opacity="0.85">scanquality.py]</text>
+<text x="1125.0" y="685.4999999999999" font-size="14" fill="#0b2545" font-weight="400" text-anchor="middle" opacity="0.95">The room as a surface;</text>
+<text x="1125.0" y="704.3999999999999" font-size="14" fill="#0b2545" font-weight="400" text-anchor="middle" opacity="0.95">good / re-record.</text>
+<path d="M270 659L300 659" fill="none" stroke="#5f6b7a" stroke-width="1.6" marker-end="url(#arr)"/>
+<path d="M510 659L540 659" fill="none" stroke="#5f6b7a" stroke-width="1.6" marker-end="url(#arr)"/>
+<path d="M750 659L780 659" fill="none" stroke="#5f6b7a" stroke-width="1.6" marker-end="url(#arr)"/>
+<path d="M990 659L1020 659" fill="none" stroke="#5f6b7a" stroke-width="1.6" marker-end="url(#arr)"/>
+<path d="M405.0 454L405.0 540L165.0 540L165.0 600" fill="none" stroke="#5f6b7a" stroke-width="1.6" marker-end="url(#arr)"/>
+<rect x="173.0" y="562" width="101.10000000000001" height="38" rx="4" fill="#ffffff"/>
+<text x="179.0" y="576" font-size="13.5" fill="#334155" font-weight="600" text-anchor="start" opacity="1.0">starts</text>
+<text x="179.0" y="593" font-size="12.5" fill="#64748b" font-weight="400" text-anchor="start" opacity="1.0">[subprocess]</text>
+<text x="640" y="768" font-size="13.5" fill="#334155" font-weight="600" text-anchor="middle" opacity="1.0">a recording:  Job runner  &gt;  Capture readers  &gt;  Map builder  &gt;  Room plan  &gt;  3D model and verdict</text>
+<text x="640" y="792" font-size="13.5" fill="#475569" font-weight="400" text-anchor="middle" opacity="1.0">everything the worker makes is written to the map store (data/maps), where Map access reads it</text>
+<rect x="36" y="879" width="18" height="16" rx="4" fill="#85bbf0"/>
+<text x="62" y="892" font-size="13" fill="#475569" font-weight="400" text-anchor="start" opacity="1.0">Component (module files)</text>
+<rect x="235.60000000000002" y="879" width="18" height="16" rx="4" fill="#8a8a8a"/>
+<text x="261.6" y="892" font-size="13" fill="#475569" font-weight="400" text-anchor="start" opacity="1.0">Other system</text>
+</svg>

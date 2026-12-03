@@ -45,7 +45,7 @@ packages = ["src/locserver"]
 allow-direct-references = true
 
 # PyTorch 2.14.1 + CUDA 12.6 is the last official Windows build line that still
-# ships kernels for Pascal GPUs (GTX 10xx, sm_61). See README "GPU support".
+# ships kernels for Pascal GPUs (GTX 10xx, sm_61). See docs/pipeline.md, "GPU support".
 [[tool.uv.index]]
 name = "pytorch-cu126"
 url = "https://download.pytorch.org/whl/cu126"

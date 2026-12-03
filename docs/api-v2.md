@@ -5,7 +5,7 @@ phone.** The table at the end says what was verified and how. Shapes may still
 gain fields, but documented fields will not change meaning without a note in
 the change log at the bottom.
 
-Everything in the v1 reference (`README.md`, "API reference") stays valid.
+Everything in the [v1 reference](api.md) stays valid.
 v2 only **adds** endpoints and response fields.
 
 Contents: [compatibility](#1-compatibility) · [recording upload](#2-upload-a-room-recording) ·
@@ -112,7 +112,7 @@ changes nothing.
   the room corners should be seen at least once. Turning on the spot is not
   enough: without sideways movement the map has no parallax, its 3D points are
   unreliable and the walls end up in the wrong place (measured on the test
-  sequence, see README).
+  sequence, see [Maps and room plans](maps.md)).
 * The door: fully in view (both jambs, the top, the floor in front of it) from
   at least two positions ≥ 1.5 m away. Record it in the state it will have when
   the portal is used (open or closed) — a closed door is found by the image
@@ -729,7 +729,7 @@ Both modes send `X-Device-Role` (section 9.1).
 | Part | State | Verified how |
 |---|---|---|
 | `capabilities`, `api_revision`, `jobs` in `/health` | done | tests |
-| `POST /maps/{id}/recording`, `/jobs`, cancel, queue, restart handling | done | tests with a stub builder; one real build through the running server from a synthetic recording in the ViroReact format (README, "Room plan") |
+| `POST /maps/{id}/recording`, `/jobs`, cancel, queue, restart handling | done | tests with a stub builder; one real build through the running server from a synthetic recording in the ViroReact format ([Maps and room plans](maps.md)) |
 | Room plan: floor, ceiling, walls, corners | done | synthetic rooms (exact ground truth); public TUM sequence against its Kinect depth |
 | Openings: geometry (open doorways) | done | synthetic rooms only |
 | Openings: image detector (closed doors) | done | synthetic boxes in tests; the real detector only looked at on TUM frames (no door ground truth there) |

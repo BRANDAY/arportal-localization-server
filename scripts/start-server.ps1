@@ -46,7 +46,7 @@ $python = Join-Path $venv "Scripts\python.exe"
 if (-not (Test-Path $python)) {
     if (-not (Get-Command uv -ErrorAction SilentlyContinue)) {
         Fail "The Python environment is not installed yet, and the program 'uv' that installs it was not found." @(
-            "1. Install uv (README.md, section 'Setup (Windows)').",
+            "1. Install uv (docs/guide.md, section 'Setup (Windows)').",
             "2. Open PowerShell in this folder and run:",
             "       powershell -ExecutionPolicy Bypass -Command `". .\env.ps1; uv sync`"",
             "   (it downloads several GB, mostly PyTorch). Then start again.")
@@ -55,7 +55,7 @@ if (-not (Test-Path $python)) {
         "Install it once: open PowerShell in this folder and run",
         "    powershell -ExecutionPolicy Bypass -Command `". .\env.ps1; uv sync`"",
         "(it downloads several GB, mostly PyTorch). Then start again.",
-        "More: README.md, section 'Setup (Windows)'.")
+        "More: docs/guide.md, section 'Setup (Windows)'.")
 }
 
 function Get-Health {
